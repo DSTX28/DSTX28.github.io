@@ -330,7 +330,7 @@
 
   <p class="section-intro">
     Semiconductor process modeling, yield analysis on real fab data,
-    and circuit design validated on the bench.
+    circuit design validated on the bench, and embedded systems on the Raspberry Pi.
   </p>
 
       <div class="grid">
@@ -429,6 +429,54 @@
           <p class="links">
             <a href="https://github.com/DSTX28/Univ-Projects/tree/main/bandpass-filter-design">Project →</a>
           </p>
+        </article>
+
+        <article class="card">
+          <h3>Microprocessors: Raspberry Pi Embedded Labs</h3>
+          <p class="date">Spring 2026 · ECEN 3213</p>
+          <img class="shot" src="assets/pi-lcd-lab.jpg"
+               alt="Raspberry Pi driving a 1602 LCD over I2C on a breadboard">
+          <p>
+            Six labs from ARM assembly to interrupt-driven peripherals:
+            GPIO, an ADS1015 I²C ADC, an R-2R DAC, an HD44780 LCD over I²C,
+            a two-button lap-timer state machine, and L293D H-bridge PWM motor control.
+          </p>
+          <ul>
+            <li>CI compiles every lab without hardware and runs the ARM
+              assembly under QEMU.</li>
+            <li>Re-reviewed my own code against datasheets and report photos:
+              found a lost-output bug in the assembly, an I²C byte-order issue,
+              and an inverted button reading.</li>
+          </ul>
+          <span class="tag">C / C++</span>
+          <span class="tag">ARM Assembly</span>
+          <span class="tag">I²C · PWM · Interrupts</span>
+          <span class="tag">Oscilloscope</span>
+          <p class="links">
+            <a href="https://github.com/DSTX28/microprocessors-raspberry-pi">Code &amp; reports →</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>OSU × Textron Aviation Datathon</h3>
+          <p class="date">February 2026 · Team of 4</p>
+          <p>
+            Two-day case competition: plan a demonstration tour for the new
+            Beechcraft Denali, aimed at the regions with the most demand.
+          </p>
+          <ul>
+            <li>Joined four sponsor datasets (133,849 customer accounts,
+              86,311 aircraft-ownership records, 37,553 airports, aircraft specs)
+              to rank demand by sales zone, city, and account type.</li>
+            <li>Applied pilot duty limits, repositioning time, and aircraft
+              range to build a 21-day route plan: six demo days per regional
+              cluster, rest days between, starting with the highest-demand zone.</li>
+            <li>Submitted an executive summary and presented a 10-minute
+              recommendation to the judges.</li>
+          </ul>
+          <span class="tag">Data Analysis</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Presenting to Judges</span>
         </article>
 
 
@@ -642,6 +690,9 @@
     <span class="tag">C</span>
     <span class="tag">C++</span>
     <span class="tag">SystemVerilog</span>
+    <span class="tag">ARM Assembly</span>
+    <span class="tag">Embedded Linux (Raspberry Pi, WiringPi)</span>
+    <span class="tag">I²C / PWM / Interrupts</span>
     <span class="tag">UNIX/Linux</span>
         <span class="tag">NumPy / SciPy / pandas</span>
         <span class="tag">scikit-learn</span>
@@ -665,6 +716,7 @@
     <span class="tag">Function Generator</span>
     <span class="tag">Digital Multimeter</span>
     <span class="tag">Bench Power Supply</span>
+    <span class="tag">NI ELVIS III</span>
   </div>
 
   <div class="card">
